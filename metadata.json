@@ -1,0 +1,5 @@
+{
+  "name": "Landmark Lens",
+  "description": "An AI-powered photo tourism app. Upload a photo of a landmark, and the app will identify it, provide its history, and generate an audio narration of the story behind it.",
+  "requestFramePermissions": []
+}
